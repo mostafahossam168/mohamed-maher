@@ -1,0 +1,136 @@
+/* =============================================
+   Base
+   ============================================= */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0A0A0A;
+    color: #e5e2e1;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* =============================================
+   Icons
+   ============================================= */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+}
+
+/* =============================================
+   Red Line Motifs
+   ============================================= */
+
+/* Inline prefix before text (hero label) */
+.red-line-motif-inline::before {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background-color: #D63C00;
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+/* Horizontal gradient rule (skills card bottom) */
+.red-line-motif-hr {
+    height: 2px;
+    background: linear-gradient(to right, #D63C00 60%, #333333 40%);
+}
+
+/* Top-left corner accent for form card */
+.red-line-motif-abs {
+    position: relative;
+}
+
+.red-line-motif-abs::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background-color: #D63C00;
+}
+
+/* =============================================
+   Hero Portrait
+   ============================================= */
+.portrait-container {
+    position: relative;
+    z-index: 10;
+}
+
+.portrait-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(214, 60, 0, 0.15) 0%, rgba(10, 10, 10, 0) 70%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* =============================================
+   Buttons
+   ============================================= */
+
+/* Clipped top-left corner for hero CTA */
+.clip-corner {
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%, 0 25%);
+}
+
+/* Clipped bottom-right corner for form submit */
+.primary-btn-clip {
+    clip-path: polygon(0 0, 100% 0, 100% 70%, 95% 100%, 0 100%);
+}
+
+/* =============================================
+   Experience Badge Pulse
+   ============================================= */
+.badge-pulse {
+    animation: badgePulse 3s infinite;
+}
+
+@keyframes badgePulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(214, 60, 0, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 20px rgba(214, 60, 0, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(214, 60, 0, 0);
+    }
+}
+
+/* =============================================
+   Contact Form
+   ============================================= */
+.form-underline {
+    border-bottom: 1px solid #333333;
+    transition: border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.form-underline:focus-within {
+    border-bottom-color: #D63C00;
+}
+
+/* =============================================
+   Work Experience Timeline
+   ============================================= */
+.timeline-line {
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, #D63C00 30%, #333333 100%);
+}
